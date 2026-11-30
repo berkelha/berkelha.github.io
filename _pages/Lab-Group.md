@@ -13,24 +13,27 @@ redirect_from:
 
 ## Current Group Members
 
-**LaTreesha Washington:** MS Student<br>
+**Megan Oddie:** PhD Student<br>
 
 **Bilal Kaludi:** Data scientist<br>
-
-**Maren Gingerich:** MS Student<br>
-
-**Melinda Martinez:** MS Student<br>
 
 **CJ Sagi:** Undegraduate researcher<br>
 
 **Whitney Romero:** Undegraduate researcher<br>
 
 
-
-
 ---
 
 ## Alumni
+
+**LaTreesha Washington:** MS Student<br>
+_Spatial and Temporal Variations in Aerosol Concentrations Along a Walking Transect in Chicago_<br>
+
+**Maren Gingerich:** MS Student<br>
+_Intra-Urban Gradients in Greenness Shape Physiological and Physical Constraints on Evapotranspiration_<br>
+
+**Melinda Martinez:** MS Student<br>
+_Frequency, distribution, and magnitude of leaf wetness across the NEON network_<br>
 
 **Jangho Lee:** Postdoctoral Researcher currently at Courant Institute at NYU<br>
 _Urban climate and data analytics_
