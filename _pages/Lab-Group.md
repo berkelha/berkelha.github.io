@@ -15,6 +15,10 @@ redirect_from:
 
 **Megan Oddie:** PhD Student<br>
 
+**Jack Breiter:** Research Technician<br>
+
+**Megan Ferguson:** Research Technician<br>
+
 **Bilal Kaludi:** Data scientist<br>
 
 **CJ Sagi:** Undegraduate researcher<br>
